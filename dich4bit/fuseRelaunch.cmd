@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -o "/home/ise/study/dich4bit/test_isim_beh.exe" -prj "/home/ise/study/dich4bit/test_beh.prj" "work.test" "work.glbl" 

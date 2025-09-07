@@ -1,0 +1,3 @@
+verilog work "FFT.v"
+verilog work "../Couter4bitdemUD/Counter4bitdem.v"
+verilog work "AutoCounter.v"

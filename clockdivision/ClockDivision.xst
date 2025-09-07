@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/study/clockdivision/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/study/clockdivision/xst"
+elaborate
+-ifn ClockDivision.prj
+-ifmt mixed

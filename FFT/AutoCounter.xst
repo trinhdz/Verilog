@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/study/FFT/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/study/FFT/xst"
+elaborate
+-ifn AutoCounter.prj
+-ifmt mixed

@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/full_adder/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/full_adder/xst"
+elaborate
+-ifn FullAdder4bit.prj
+-ifmt mixed

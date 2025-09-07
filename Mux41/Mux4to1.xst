@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/Mux41/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/Mux41/xst"
+elaborate
+-ifn Mux4to1.prj
+-ifmt mixed

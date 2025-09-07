@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/study/ALU4bit/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/study/ALU4bit/xst"
+elaborate
+-ifn alu4bit.prj
+-ifmt mixed

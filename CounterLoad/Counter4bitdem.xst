@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/study/CounterLoad/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/study/CounterLoad/xst"
+elaborate
+-ifn Counter4bitdem.prj
+-ifmt mixed

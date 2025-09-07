@@ -1,0 +1,5 @@
+set -tmpdir "/home/ise/study/Couter4bitdemUD/xst/projnav.tmp"
+set -xsthdpdir "/home/ise/study/Couter4bitdemUD/xst"
+elaborate
+-ifn Counter4bitdem.prj
+-ifmt mixed

@@ -1,0 +1,10 @@
+Command line:
+   test_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  41664
+
+Sat Aug 30 10:34:43 2025
+
+
+ Elaboration Time: 0.02 sec
